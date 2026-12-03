@@ -36,7 +36,7 @@ jobs:
           GOARCH: ${{ matrix.goarch }}
           CGO_ENABLED: 0
         run: |
-          go build -o lets_phinary_go-${{ matrix.goos }}-${{ matrix.goarch }} ./cmd/lets_phinary.go
+          go build -o lets_phinary_go-${{ matrix.goos }}-${{ matrix.goarch }} lets_phinary.go
 
       - uses: actions/upload-artifact@v4
         with:
